@@ -1,0 +1,2376 @@
+[
+ {
+  "company": "Accenture",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://freshershunt.in/accenture-interview-questions/"
+  ],
+  "times_reported": 77,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "Accenture",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/accenture-interview-questions/"
+  ],
+  "times_reported": 42,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "Accenture",
+  "category": "hr",
+  "question": "Do you have any questions for us?",
+  "sources": [
+   "https://freshershunt.in/accenture-interview-questions/"
+  ],
+  "times_reported": 38,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Accenture",
+  "category": "hr",
+  "question": "Do you have any certifications?",
+  "sources": [
+   "https://freshershunt.in/accenture-interview-questions/"
+  ],
+  "times_reported": 8,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Accenture",
+  "category": "hr",
+  "question": "Why Accenture?",
+  "sources": [
+   "https://unstop.com/blog/accenture-interview-questions",
+   "https://interviewbit.com/accenture-interview-questions",
+   "https://freshershunt.in/accenture-interview-questions/"
+  ],
+  "times_reported": 6,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "gives a reason specific to this company",
+    "connects it to their own skills or goals",
+    "shows some research beyond brand name or salary"
+   ]
+  }
+ },
+ {
+  "company": "Accenture",
+  "category": "hr",
+  "question": "What are your strengths and weaknesses?",
+  "sources": [
+   "https://freshershunt.in/accenture-interview-questions/"
+  ],
+  "times_reported": 6,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "a strength backed by an example",
+    "a genuine weakness",
+    "what they are doing to improve it"
+   ]
+  }
+ },
+ {
+  "company": "Accenture",
+  "category": "hr",
+  "question": "What are your hobbies?",
+  "sources": [
+   "https://freshershunt.in/accenture-interview-questions/"
+  ],
+  "times_reported": 4,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Accenture",
+  "category": "technical",
+  "question": "What is the difference between a dictionary and a tuple in Python?",
+  "sources": [
+   "https://unstop.com/blog/accenture-interview-questions",
+   "https://interviewbit.com/accenture-interview-questions"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "dictionary maps keys to values; tuple is an ordered sequence",
+    "dictionary is mutable; tuple is immutable",
+    "lookup by key vs by index"
+   ]
+  }
+ },
+ {
+  "company": "Accenture",
+  "category": "technical",
+  "question": "What is runtime polymorphism in Java?",
+  "sources": [
+   "https://unstop.com/blog/accenture-interview-questions",
+   "https://interviewbit.com/accenture-interview-questions"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "method overriding",
+    "the object's actual type decides which method runs (dynamic dispatch)",
+    "example of a parent reference holding a child object"
+   ]
+  }
+ },
+ {
+  "company": "Accenture",
+  "category": "hr",
+  "question": "Describe a mistake you made and how you fixed it.",
+  "sources": [
+   "https://unstop.com/blog/accenture-interview-questions",
+   "https://interviewbit.com/accenture-interview-questions"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "names a real, specific mistake and owns it",
+    "explains what they did to fix it",
+    "says what changed afterwards"
+   ]
+  }
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Course Schedule II",
+  "sources": [
+   "https://interviewexperiences.in/company/amazon/interview-questions"
+  ],
+  "times_reported": 9
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Search in Rotated Sorted Array",
+  "sources": [
+   "https://interviewexperiences.in/company/amazon/interview-questions"
+  ],
+  "times_reported": 9
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Word Ladder",
+  "sources": [
+   "https://interviewexperiences.in/company/amazon/interview-questions"
+  ],
+  "times_reported": 9
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Number of Islands",
+  "sources": [
+   "https://interviewexperiences.in/company/amazon/interview-questions"
+  ],
+  "times_reported": 9
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "LRU Cache",
+  "sources": [
+   "https://interviewexperiences.in/company/amazon/interview-questions"
+  ],
+  "times_reported": 9
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Longest Substring Without Repeating Characters",
+  "sources": [
+   "https://interviewexperiences.in/company/amazon/interview-questions"
+  ],
+  "times_reported": 7
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Find Median from Data Stream",
+  "sources": [
+   "https://interviewexperiences.in/company/amazon/interview-questions"
+  ],
+  "times_reported": 7
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Group Anagrams",
+  "sources": [
+   "https://interviewexperiences.in/company/amazon/interview-questions"
+  ],
+  "times_reported": 6
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Trapping Rain Water",
+  "sources": [
+   "https://interviewexperiences.in/company/amazon/interview-questions"
+  ],
+  "times_reported": 6
+ },
+ {
+  "company": "Amazon",
+  "category": "behavioral",
+  "question": "Tell me about a time you faced a conflict and how you handled it.",
+  "sources": [
+   "https://amazon.jobs/content/en/how-we-hire/sde-ii-interview-prep",
+   "https://www.tryexponent.com/guides/amazon-software-development-engineer-interview"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Amazon",
+  "category": "behavioral",
+  "question": "Tell me about a time you failed.",
+  "sources": [
+   "https://amazon.jobs/content/en/how-we-hire/sde-ii-interview-prep",
+   "https://www.tryexponent.com/guides/amazon-software-development-engineer-interview"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Amazon",
+  "category": "behavioral",
+  "question": "Describe a time you had to motivate a teammate.",
+  "sources": [
+   "https://amazon.jobs/content/en/how-we-hire/sde-ii-interview-prep",
+   "https://www.tryexponent.com/guides/amazon-software-development-engineer-interview"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Amazon",
+  "category": "behavioral",
+  "question": "Which Leadership Principle do you least align with, and why?",
+  "sources": [
+   "https://amazon.jobs/content/en/how-we-hire/sde-ii-interview-prep",
+   "https://www.tryexponent.com/guides/amazon-software-development-engineer-interview"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Cognizant",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://www.foundit.in/career-advice/cognizant-interview-questions/",
+   "https://www.ambitionbox.com/interviews/cognizant-interview-questions/fresher-candidates",
+   "https://freshershunt.in/cognizant-interview-questions/"
+  ],
+  "times_reported": 39,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "Cognizant",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/cognizant-interview-questions/"
+  ],
+  "times_reported": 13,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "Cognizant",
+  "category": "hr",
+  "question": "Are you willing to relocate?",
+  "sources": [
+   "https://freshershunt.in/cognizant-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Cognizant",
+  "category": "technical",
+  "question": "What are the OOP concepts?",
+  "sources": [
+   "https://freshershunt.in/cognizant-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "encapsulation",
+    "abstraction",
+    "inheritance",
+    "polymorphism",
+    "an example for at least one"
+   ]
+  }
+ },
+ {
+  "company": "Cognizant",
+  "category": "hr",
+  "question": "What are your hobbies?",
+  "sources": [
+   "https://freshershunt.in/cognizant-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Cognizant",
+  "category": "hr",
+  "question": "Are you comfortable working in shifts?",
+  "sources": [
+   "https://freshershunt.in/cognizant-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Cognizant",
+  "category": "hr",
+  "question": "Why are you interested in working at Cognizant?",
+  "sources": [
+   "https://www.foundit.in/career-advice/cognizant-interview-questions/",
+   "https://www.ambitionbox.com/interviews/cognizant-interview-questions/fresher-candidates"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "gives a reason specific to this company",
+    "connects it to their own skills or goals",
+    "shows some research beyond brand name or salary"
+   ]
+  }
+ },
+ {
+  "company": "Google",
+  "category": "coding",
+  "question": "Find Triplet in Stream with Threshold",
+  "sources": [
+   "https://interviewexperiences.in/company/google/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Google",
+  "category": "coding",
+  "question": "Top K Frequent Elements",
+  "sources": [
+   "https://interviewexperiences.in/company/google/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Google",
+  "category": "coding",
+  "question": "Merge Overlapping Intervals with Names",
+  "sources": [
+   "https://interviewexperiences.in/company/google/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Google",
+  "category": "coding",
+  "question": "BST Inorder Successor and Predecessor with Parent Pointer",
+  "sources": [
+   "https://interviewexperiences.in/company/google/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Google",
+  "category": "coding",
+  "question": "Implement a queue using two stacks.",
+  "sources": [
+   "https://www.interviewkickstart.com/interview-questions/google-software-engineer-interview-questions",
+   "https://jobright.ai/blog/google-technical-interview-questions-complete-guide-2026/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Google",
+  "category": "coding",
+  "question": "Find the longest chain that can be formed from a set of pairs.",
+  "sources": [
+   "https://www.interviewkickstart.com/interview-questions/google-software-engineer-interview-questions",
+   "https://jobright.ai/blog/google-technical-interview-questions-complete-guide-2026/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Google",
+  "category": "coding",
+  "question": "Order tasks with dependencies (topological sort).",
+  "sources": [
+   "https://www.interviewkickstart.com/interview-questions/google-software-engineer-interview-questions",
+   "https://jobright.ai/blog/google-technical-interview-questions-complete-guide-2026/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Google",
+  "category": "system_design",
+  "question": "Design an API rate limiter.",
+  "sources": [
+   "https://www.interviewkickstart.com/interview-questions/google-software-engineer-interview-questions",
+   "https://jobright.ai/blog/google-technical-interview-questions-complete-guide-2026/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Google",
+  "category": "behavioral",
+  "question": "Tell me about a challenge you faced in a past project.",
+  "sources": [
+   "https://www.interviewkickstart.com/interview-questions/google-software-engineer-interview-questions",
+   "https://jobright.ai/blog/google-technical-interview-questions-complete-guide-2026/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Google",
+  "category": "behavioral",
+  "question": "Describe a conflict with a colleague and how you handled it.",
+  "sources": [
+   "https://www.interviewkickstart.com/interview-questions/google-software-engineer-interview-questions",
+   "https://jobright.ai/blog/google-technical-interview-questions-complete-guide-2026/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Google",
+  "category": "hr",
+  "question": "Why do you want to work at Google?",
+  "sources": [
+   "https://www.interviewkickstart.com/interview-questions/google-software-engineer-interview-questions",
+   "https://jobright.ai/blog/google-technical-interview-questions-complete-guide-2026/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "gives a reason specific to this company",
+    "connects it to their own skills or goals",
+    "shows some research beyond brand name or salary"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://unstop.com/blog/infosys-interview-questions",
+   "https://www.interviewbit.com/infosys-interview-questions/",
+   "https://freshershunt.in/infosys-interview-questions/"
+  ],
+  "times_reported": 100,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/infosys-interview-questions/"
+  ],
+  "times_reported": 47,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "hr",
+  "question": "Do you have any questions for us?",
+  "sources": [
+   "https://freshershunt.in/infosys-interview-questions/"
+  ],
+  "times_reported": 41,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "technical",
+  "question": "What are the OOP concepts?",
+  "sources": [
+   "https://freshershunt.in/infosys-interview-questions/"
+  ],
+  "times_reported": 12,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "encapsulation",
+    "abstraction",
+    "inheritance",
+    "polymorphism",
+    "an example for at least one"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "hr",
+  "question": "Why IT?",
+  "sources": [
+   "https://freshershunt.in/infosys-interview-questions/"
+  ],
+  "times_reported": 9,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "a specific reason for interest",
+    "evidence such as a course or project",
+    "a direction they want to grow in"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "technical",
+  "question": "What is polymorphism?",
+  "sources": [
+   "https://unstop.com/blog/infosys-interview-questions",
+   "https://www.interviewbit.com/infosys-interview-questions/",
+   "https://freshershunt.in/infosys-interview-questions/"
+  ],
+  "times_reported": 6,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "one interface, many implementations",
+    "compile-time (overloading) and runtime (overriding)",
+    "a concrete example"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "hr",
+  "question": "Why Infosys?",
+  "sources": [
+   "https://unstop.com/blog/infosys-interview-questions",
+   "https://www.interviewbit.com/infosys-interview-questions/",
+   "https://freshershunt.in/infosys-interview-questions/"
+  ],
+  "times_reported": 6,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "gives a reason specific to this company",
+    "connects it to their own skills or goals",
+    "shows some research beyond brand name or salary"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "hr",
+  "question": "Do you have a laptop?",
+  "sources": [
+   "https://freshershunt.in/infosys-interview-questions/"
+  ],
+  "times_reported": 6,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "technical",
+  "question": "What is the difference between method overloading and overriding?",
+  "sources": [
+   "https://unstop.com/blog/infosys-interview-questions",
+   "https://www.interviewbit.com/infosys-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "overloading: same name, different parameters",
+    "overriding: subclass redefines a parent method with the same signature",
+    "overloading resolved at compile time, overriding at runtime"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "technical",
+  "question": "How does C++ differ from Java?",
+  "sources": [
+   "https://unstop.com/blog/infosys-interview-questions",
+   "https://www.interviewbit.com/infosys-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "C++ compiles to native code; Java to bytecode run on the JVM",
+    "manual memory management vs garbage collection",
+    "C++ has pointers and multiple class inheritance; Java has references and single class inheritance plus interfaces"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "technical",
+  "question": "What is a linked list?",
+  "sources": [
+   "https://unstop.com/blog/infosys-interview-questions",
+   "https://www.interviewbit.com/infosys-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "nodes, each holding data and a reference to the next",
+    "not stored contiguously",
+    "cheap insert/delete at a known node, linear-time access",
+    "singly, doubly or circular variants"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "technical",
+  "question": "Explain your project and your role in it.",
+  "sources": [
+   "https://unstop.com/blog/infosys-interview-questions",
+   "https://www.interviewbit.com/infosys-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "separates own contribution from the team's",
+    "names the technologies and why they were chosen",
+    "describes one difficulty and how it was solved"
+   ]
+  }
+ },
+ {
+  "company": "Infosys",
+  "category": "hr",
+  "question": "Are you ready to relocate?",
+  "sources": [
+   "https://unstop.com/blog/infosys-interview-questions",
+   "https://www.interviewbit.com/infosys-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Meta",
+  "category": "coding",
+  "question": "Minimum Remove to Make Valid Parentheses",
+  "sources": [
+   "https://interviewexperiences.in/company/meta/interview-questions"
+  ],
+  "times_reported": 16
+ },
+ {
+  "company": "Meta",
+  "category": "coding",
+  "question": "Valid Word Abbreviation",
+  "sources": [
+   "https://interviewexperiences.in/company/meta/interview-questions"
+  ],
+  "times_reported": 11
+ },
+ {
+  "company": "Meta",
+  "category": "coding",
+  "question": "Binary Tree Vertical Order Traversal",
+  "sources": [
+   "https://interviewexperiences.in/company/meta/interview-questions"
+  ],
+  "times_reported": 11
+ },
+ {
+  "company": "Meta",
+  "category": "coding",
+  "question": "Buildings With an Ocean View",
+  "sources": [
+   "https://interviewexperiences.in/company/meta/interview-questions"
+  ],
+  "times_reported": 10
+ },
+ {
+  "company": "Meta",
+  "category": "coding",
+  "question": "Nested List Weight Sum",
+  "sources": [
+   "https://interviewexperiences.in/company/meta/interview-questions"
+  ],
+  "times_reported": 8
+ },
+ {
+  "company": "Meta",
+  "category": "coding",
+  "question": "Can a string become a palindrome after deleting at most one character?",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/meta/software-engineer",
+   "https://interviewexperiences.in/company/meta/interview-questions"
+  ],
+  "times_reported": 7
+ },
+ {
+  "company": "Meta",
+  "category": "coding",
+  "question": "LRU Cache",
+  "sources": [
+   "https://interviewexperiences.in/company/meta/interview-questions"
+  ],
+  "times_reported": 7
+ },
+ {
+  "company": "Meta",
+  "category": "coding",
+  "question": "Lowest Common Ancestor of a Binary Tree",
+  "sources": [
+   "https://interviewexperiences.in/company/meta/interview-questions"
+  ],
+  "times_reported": 7
+ },
+ {
+  "company": "Meta",
+  "category": "system_design",
+  "question": "Design Facebook's News Feed at scale.",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/meta/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Meta",
+  "category": "system_design",
+  "question": "Design a system that handles a large number of concurrent requests.",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/meta/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Meta",
+  "category": "behavioral",
+  "question": "Describe a major challenge you overcame in your career.",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/meta/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Meta",
+  "category": "behavioral",
+  "question": "How does your past experience fit this role?",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/meta/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Microsoft",
+  "category": "coding",
+  "question": "Asteroid Collision",
+  "sources": [
+   "https://interviewexperiences.in/company/microsoft/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Microsoft",
+  "category": "coding",
+  "question": "Meeting Rooms II",
+  "sources": [
+   "https://interviewexperiences.in/company/microsoft/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Microsoft",
+  "category": "coding",
+  "question": "Number of Islands",
+  "sources": [
+   "https://interviewexperiences.in/company/microsoft/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Microsoft",
+  "category": "coding",
+  "question": "Gas Station",
+  "sources": [
+   "https://interviewexperiences.in/company/microsoft/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Microsoft",
+  "category": "coding",
+  "question": "3Sum",
+  "sources": [
+   "https://interviewexperiences.in/company/microsoft/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Microsoft",
+  "category": "coding",
+  "question": "Set Matrix Zeroes",
+  "sources": [
+   "https://interviewexperiences.in/company/microsoft/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Microsoft",
+  "category": "coding",
+  "question": "Sliding Window Maximum.",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/microsoft/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Microsoft",
+  "category": "coding",
+  "question": "Design and implement an LRU cache.",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/microsoft/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Microsoft",
+  "category": "system_design",
+  "question": "Design an ATM system.",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/microsoft/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Microsoft",
+  "category": "system_design",
+  "question": "Design an online shopping system.",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/microsoft/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Microsoft",
+  "category": "system_design",
+  "question": "Design a to-do list application.",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/microsoft/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Microsoft",
+  "category": "behavioral",
+  "question": "What is the hardest bug you have fixed?",
+  "sources": [
+   "https://www.1point3acres.com/interview/company/microsoft/software-engineer"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "TCS",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://freshershunt.in/tcs-interview-questions/"
+  ],
+  "times_reported": 153,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "TCS",
+  "category": "hr",
+  "question": "Why do you want to join TCS?",
+  "sources": [
+   "https://www.interviewbit.com/tcs-nqt-interview-questions/",
+   "https://www.upgrad.com/blog/tcs-nqt-interview-questions/",
+   "https://freshershunt.in/tcs-interview-questions/"
+  ],
+  "times_reported": 45,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "gives a reason specific to this company",
+    "connects it to their own skills or goals",
+    "shows some research beyond brand name or salary"
+   ]
+  }
+ },
+ {
+  "company": "TCS",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/tcs-interview-questions/"
+  ],
+  "times_reported": 42,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "TCS",
+  "category": "hr",
+  "question": "Do you have any questions for us?",
+  "sources": [
+   "https://freshershunt.in/tcs-interview-questions/"
+  ],
+  "times_reported": 17,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "TCS",
+  "category": "hr",
+  "question": "What do you know about TCS?",
+  "sources": [
+   "https://www.interviewbit.com/tcs-nqt-interview-questions/",
+   "https://www.upgrad.com/blog/tcs-nqt-interview-questions/",
+   "https://freshershunt.in/tcs-interview-questions/"
+  ],
+  "times_reported": 15,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "IT services and consulting company, part of the Tata group",
+    "one specific service, product or initiative",
+    "links it to the candidate's goals"
+   ]
+  }
+ },
+ {
+  "company": "TCS",
+  "category": "hr",
+  "question": "Are you willing to relocate?",
+  "sources": [
+   "https://www.interviewbit.com/tcs-nqt-interview-questions/",
+   "https://www.upgrad.com/blog/tcs-nqt-interview-questions/",
+   "https://freshershunt.in/tcs-interview-questions/"
+  ],
+  "times_reported": 14,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "TCS",
+  "category": "hr",
+  "question": "Tell me about your family background.",
+  "sources": [
+   "https://freshershunt.in/tcs-interview-questions/"
+  ],
+  "times_reported": 11,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "TCS",
+  "category": "coding",
+  "question": "Write a program to print the Fibonacci series.",
+  "sources": [
+   "https://www.interviewbit.com/tcs-nqt-interview-questions/",
+   "https://www.upgrad.com/blog/tcs-nqt-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "TCS",
+  "category": "coding",
+  "question": "Write any sorting algorithm.",
+  "sources": [
+   "https://www.interviewbit.com/tcs-nqt-interview-questions/",
+   "https://www.upgrad.com/blog/tcs-nqt-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "TCS",
+  "category": "hr",
+  "question": "Are you comfortable working night shifts?",
+  "sources": [
+   "https://www.interviewbit.com/tcs-nqt-interview-questions/",
+   "https://www.upgrad.com/blog/tcs-nqt-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": 81,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": 52,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "hr",
+  "question": "Do you have any backlogs?",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": 25,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "hr",
+  "question": "Are you willing to relocate?",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": 22,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "hr",
+  "question": "Do you have any questions for us?",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": 17,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "hr",
+  "question": "Why Wipro?",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": 13,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "gives a reason specific to this company",
+    "connects it to their own skills or goals",
+    "shows some research beyond brand name or salary"
+   ]
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "hr",
+  "question": "Are you ready to sign a service bond?",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": 9,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "technical",
+  "question": "What are the OOP concepts?",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "encapsulation",
+    "abstraction",
+    "inheritance",
+    "polymorphism",
+    "an example for at least one"
+   ]
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "technical",
+  "question": "What is the difference between a primary key and a unique key?",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "both enforce uniqueness",
+    "one primary key per table, several unique keys allowed",
+    "primary key cannot be NULL; unique key can"
+   ]
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "technical",
+  "question": "What is normalization and why is it needed?",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "organising tables to reduce redundancy",
+    "prevents insert, update and delete anomalies",
+    "describes 1NF, 2NF or 3NF"
+   ]
+  }
+ },
+ {
+  "company": "Wipro",
+  "category": "technical",
+  "question": "Explain the different types of SQL joins.",
+  "sources": [
+   "https://freshershunt.in/wipro-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "INNER returns only matching rows",
+    "LEFT and RIGHT keep all rows of one side, NULLs where unmatched",
+    "FULL OUTER keeps all rows of both; CROSS gives every combination"
+   ]
+  }
+ },
+ {
+  "company": "Capgemini",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": 54,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "Capgemini",
+  "category": "hr",
+  "question": "Do you have any questions for us?",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": 23,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Capgemini",
+  "category": "hr",
+  "question": "Why Capgemini?",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": 12,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "gives a reason specific to this company",
+    "connects it to their own skills or goals",
+    "shows some research beyond brand name or salary"
+   ]
+  }
+ },
+ {
+  "company": "Capgemini",
+  "category": "hr",
+  "question": "What are your hobbies?",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": 11,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Capgemini",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": 25,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "Capgemini",
+  "category": "technical",
+  "question": "What are the OOP concepts?",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": 6,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "encapsulation",
+    "abstraction",
+    "inheritance",
+    "polymorphism",
+    "an example for at least one"
+   ]
+  }
+ },
+ {
+  "company": "Capgemini",
+  "category": "technical",
+  "question": "What is the difference between Python and Java?",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "Python is dynamically typed, Java statically typed",
+    "both run on a virtual machine or interpreter, with different compile steps",
+    "syntax and typical uses differ",
+    "a trade-off such as speed against development time"
+   ]
+  }
+ },
+ {
+  "company": "Capgemini",
+  "category": "technical",
+  "question": "What is the difference between a primary key and a unique key?",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "both enforce uniqueness",
+    "one primary key per table, several unique keys allowed",
+    "primary key cannot be NULL; unique key can"
+   ]
+  }
+ },
+ {
+  "company": "Capgemini",
+  "category": "coding",
+  "question": "Check whether a string is a palindrome.",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Capgemini",
+  "category": "coding",
+  "question": "Write a program to print the Fibonacci series.",
+  "sources": [
+   "https://freshershunt.in/capgemini-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Deloitte",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": 22,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "Deloitte",
+  "category": "hr",
+  "question": "Do you have any questions for us?",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": 9,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Deloitte",
+  "category": "hr",
+  "question": "Why Deloitte?",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": 5,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "gives a reason specific to this company",
+    "connects it to their own skills or goals",
+    "shows some research beyond brand name or salary"
+   ]
+  }
+ },
+ {
+  "company": "Deloitte",
+  "category": "hr",
+  "question": "Why should we hire you?",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "relevant skills backed by evidence",
+    "a link to what the role needs",
+    "concise, without unsupported claims"
+   ]
+  }
+ },
+ {
+  "company": "Deloitte",
+  "category": "hr",
+  "question": "What are your hobbies?",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Deloitte",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": 9,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "Deloitte",
+  "category": "technical",
+  "question": "What are the OOP concepts?",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": 3,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "encapsulation",
+    "abstraction",
+    "inheritance",
+    "polymorphism",
+    "an example for at least one"
+   ]
+  }
+ },
+ {
+  "company": "Deloitte",
+  "category": "technical",
+  "question": "What is a deadlock?",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "tasks wait on each other forever",
+    "the four conditions, including circular wait",
+    "one way to prevent or break it"
+   ]
+  }
+ },
+ {
+  "company": "Deloitte",
+  "category": "technical",
+  "question": "What challenges did you face in your project?",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "a specific real problem",
+    "what the candidate personally did",
+    "the result and what they learned"
+   ]
+  }
+ },
+ {
+  "company": "Deloitte",
+  "category": "coding",
+  "question": "Write a program to print the Fibonacci series.",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Deloitte",
+  "category": "coding",
+  "question": "Check whether a string is a palindrome.",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Deloitte",
+  "category": "coding",
+  "question": "Write a program to check whether a number is prime.",
+  "sources": [
+   "https://freshershunt.in/deloitte-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "HCL",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": 7,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "HCL",
+  "category": "hr",
+  "question": "Are you willing to relocate?",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "HCL",
+  "category": "hr",
+  "question": "Do you have any backlogs?",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "HCL",
+  "category": "hr",
+  "question": "Why HCL?",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": 1,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "gives a reason specific to this company",
+    "connects it to their own skills or goals",
+    "shows some research beyond brand name or salary"
+   ]
+  }
+ },
+ {
+  "company": "HCL",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": 6,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "HCL",
+  "category": "technical",
+  "question": "What is the difference between C and C++?",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "C is procedural; C++ adds object orientation",
+    "classes, overloading or templates",
+    "differences in memory management or the standard library"
+   ]
+  }
+ },
+ {
+  "company": "HCL",
+  "category": "technical",
+  "question": "What are the OOP concepts?",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "encapsulation",
+    "abstraction",
+    "inheritance",
+    "polymorphism",
+    "an example for at least one"
+   ]
+  }
+ },
+ {
+  "company": "HCL",
+  "category": "technical",
+  "question": "Explain the different types of SQL joins.",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "INNER returns only matching rows",
+    "LEFT and RIGHT keep all rows of one side, NULLs where unmatched",
+    "FULL OUTER keeps all rows of both; CROSS gives every combination"
+   ]
+  }
+ },
+ {
+  "company": "HCL",
+  "category": "coding",
+  "question": "Reverse a string with and without library functions.",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "HCL",
+  "category": "coding",
+  "question": "Find the second largest number in an array.",
+  "sources": [
+   "https://freshershunt.in/hcl-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": 52,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "hr",
+  "question": "Do you have any questions for us?",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": 14,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "hr",
+  "question": "Are you willing to relocate?",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": 5,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": 13,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "technical",
+  "question": "What is inheritance and what are its types?",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": 4,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "a class reuses and extends another",
+    "single, multilevel, hierarchical, multiple",
+    "how the candidate's language handles multiple inheritance"
+   ]
+  }
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "technical",
+  "question": "What are the OOP concepts?",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": 3,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "encapsulation",
+    "abstraction",
+    "inheritance",
+    "polymorphism",
+    "an example for at least one"
+   ]
+  }
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "technical",
+  "question": "Explain the OSI model.",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "seven layers in order",
+    "what at least three layers do",
+    "a protocol example"
+   ]
+  }
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "technical",
+  "question": "What is the difference between encapsulation and abstraction?",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "abstraction exposes what something does and hides how",
+    "encapsulation bundles and protects the data",
+    "an example of each"
+   ]
+  }
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "coding",
+  "question": "Reverse a string in place.",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "LTIMindtree",
+  "category": "coding",
+  "question": "Check whether a string is a palindrome.",
+  "sources": [
+   "https://freshershunt.in/ltimindtree-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "hr",
+  "question": "Tell me about yourself.",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": 16,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "brief background: education or experience",
+    "one or two relevant skills or projects",
+    "why this role",
+    "structured and under about two minutes"
+   ]
+  }
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "hr",
+  "question": "Do you have any questions for us?",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": 7,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "hr",
+  "question": "What are your hobbies?",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": false
+  }
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "technical",
+  "question": "What are the OOP concepts?",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": 4,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "encapsulation",
+    "abstraction",
+    "inheritance",
+    "polymorphism",
+    "an example for at least one"
+   ]
+  }
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "technical",
+  "question": "What is polymorphism?",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": 2,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "one interface, many implementations",
+    "compile-time (overloading) and runtime (overriding)",
+    "a concrete example"
+   ]
+  }
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "technical",
+  "question": "Tell me about your project.",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": 1,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "explains their own contribution",
+    "names the technologies and why they were chosen",
+    "describes one difficulty or result"
+   ]
+  }
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "technical",
+  "question": "What is encapsulation?",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "bundling data with the methods that use it",
+    "hiding internal state behind access control",
+    "a concrete example"
+   ]
+  }
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "technical",
+  "question": "Explain your project and your role in it.",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": null,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "states the problem the project solves",
+    "separates own contribution from the team's",
+    "names the technologies and why they were chosen",
+    "describes one difficulty and how it was solved"
+   ]
+  }
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "coding",
+  "question": "Explain bubble sort.",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "coding",
+  "question": "Remove duplicates from a list.",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Tech Mahindra",
+  "category": "coding",
+  "question": "Swap two numbers with and without a temporary variable.",
+  "sources": [
+   "https://freshershunt.in/tech-mahindra-interview-questions/"
+  ],
+  "times_reported": null
+ },
+ {
+  "company": "Adobe",
+  "category": "coding",
+  "question": "Longest Substring with At Most K Distinct Characters",
+  "sources": [
+   "https://interviewexperiences.in/company/adobe/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Adobe",
+  "category": "coding",
+  "question": "Merge Intervals",
+  "sources": [
+   "https://interviewexperiences.in/company/adobe/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Adobe",
+  "category": "coding",
+  "question": "LRU Cache",
+  "sources": [
+   "https://interviewexperiences.in/company/adobe/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Adobe",
+  "category": "coding",
+  "question": "Reverse Nodes in k-Group",
+  "sources": [
+   "https://interviewexperiences.in/company/adobe/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Adobe",
+  "category": "coding",
+  "question": "Longest Substring Without Repeating Characters",
+  "sources": [
+   "https://interviewexperiences.in/company/adobe/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Flipkart",
+  "category": "coding",
+  "question": "Sliding Window Maximum",
+  "sources": [
+   "https://interviewexperiences.in/company/flipkart/interview-questions"
+  ],
+  "times_reported": 8
+ },
+ {
+  "company": "Flipkart",
+  "category": "coding",
+  "question": "Symmetric Tree",
+  "sources": [
+   "https://interviewexperiences.in/company/flipkart/interview-questions"
+  ],
+  "times_reported": 6
+ },
+ {
+  "company": "Flipkart",
+  "category": "coding",
+  "question": "Maximal Square",
+  "sources": [
+   "https://interviewexperiences.in/company/flipkart/interview-questions"
+  ],
+  "times_reported": 6
+ },
+ {
+  "company": "Flipkart",
+  "category": "coding",
+  "question": "Binary Tree Maximum Path Sum",
+  "sources": [
+   "https://interviewexperiences.in/company/flipkart/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Flipkart",
+  "category": "coding",
+  "question": "Count Subarrays with At Most K Distinct Elements",
+  "sources": [
+   "https://interviewexperiences.in/company/flipkart/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Flipkart",
+  "category": "coding",
+  "question": "Minimum Number of Jumps to Reach End",
+  "sources": [
+   "https://interviewexperiences.in/company/flipkart/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Flipkart",
+  "category": "coding",
+  "question": "Alien Dictionary",
+  "sources": [
+   "https://interviewexperiences.in/company/flipkart/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Goldman Sachs",
+  "category": "coding",
+  "question": "Trapping Rain Water",
+  "sources": [
+   "https://interviewexperiences.in/company/goldman-sachs/interview-questions"
+  ],
+  "times_reported": 10
+ },
+ {
+  "company": "Goldman Sachs",
+  "category": "coding",
+  "question": "Decode Ways",
+  "sources": [
+   "https://interviewexperiences.in/company/goldman-sachs/interview-questions"
+  ],
+  "times_reported": 7
+ },
+ {
+  "company": "Goldman Sachs",
+  "category": "coding",
+  "question": "Group Anagrams",
+  "sources": [
+   "https://interviewexperiences.in/company/goldman-sachs/interview-questions"
+  ],
+  "times_reported": 7
+ },
+ {
+  "company": "Goldman Sachs",
+  "category": "coding",
+  "question": "Fraction to Recurring Decimal",
+  "sources": [
+   "https://interviewexperiences.in/company/goldman-sachs/interview-questions"
+  ],
+  "times_reported": 4
+ },
+ {
+  "company": "Goldman Sachs",
+  "category": "coding",
+  "question": "Minimum Window Substring",
+  "sources": [
+   "https://interviewexperiences.in/company/goldman-sachs/interview-questions"
+  ],
+  "times_reported": 4
+ },
+ {
+  "company": "Goldman Sachs",
+  "category": "system_design",
+  "question": "Design Twitter.",
+  "sources": [
+   "https://interviewexperiences.in/company/goldman-sachs/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Goldman Sachs",
+  "category": "system_design",
+  "question": "Design Splitwise.",
+  "sources": [
+   "https://interviewexperiences.in/company/goldman-sachs/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Oracle",
+  "category": "coding",
+  "question": "Merge Intervals",
+  "sources": [
+   "https://interviewexperiences.in/company/oracle/interview-questions"
+  ],
+  "times_reported": 5
+ },
+ {
+  "company": "Oracle",
+  "category": "coding",
+  "question": "Time Based Key-Value Store",
+  "sources": [
+   "https://interviewexperiences.in/company/oracle/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Oracle",
+  "category": "coding",
+  "question": "Merge Sort Implementation",
+  "sources": [
+   "https://interviewexperiences.in/company/oracle/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Oracle",
+  "category": "coding",
+  "question": "Insert Delete GetRandom O(1)",
+  "sources": [
+   "https://interviewexperiences.in/company/oracle/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Oracle",
+  "category": "system_design",
+  "question": "Design a URL shortener.",
+  "sources": [
+   "https://interviewexperiences.in/company/oracle/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Oracle",
+  "category": "system_design",
+  "question": "Design a healthcare system.",
+  "sources": [
+   "https://interviewexperiences.in/company/oracle/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Salesforce",
+  "category": "coding",
+  "question": "Longest Substring Without Repeating Characters",
+  "sources": [
+   "https://interviewexperiences.in/company/salesforce/interview-questions"
+  ],
+  "times_reported": 5
+ },
+ {
+  "company": "Salesforce",
+  "category": "coding",
+  "question": "Rotting Oranges",
+  "sources": [
+   "https://interviewexperiences.in/company/salesforce/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Salesforce",
+  "category": "coding",
+  "question": "Number of Islands",
+  "sources": [
+   "https://interviewexperiences.in/company/salesforce/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Salesforce",
+  "category": "coding",
+  "question": "Meeting Rooms II",
+  "sources": [
+   "https://interviewexperiences.in/company/salesforce/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Salesforce",
+  "category": "coding",
+  "question": "String Compression",
+  "sources": [
+   "https://interviewexperiences.in/company/salesforce/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Salesforce",
+  "category": "coding",
+  "question": "Product of Array Except Self",
+  "sources": [
+   "https://interviewexperiences.in/company/salesforce/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Uber",
+  "category": "coding",
+  "question": "Longest Continuous Subarray With Absolute Diff <= Limit",
+  "sources": [
+   "https://interviewexperiences.in/company/uber/interview-questions"
+  ],
+  "times_reported": 4
+ },
+ {
+  "company": "Uber",
+  "category": "coding",
+  "question": "Find the Closest Palindrome",
+  "sources": [
+   "https://interviewexperiences.in/company/uber/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Uber",
+  "category": "coding",
+  "question": "Minimum Number of Refueling Stops",
+  "sources": [
+   "https://interviewexperiences.in/company/uber/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Uber",
+  "category": "coding",
+  "question": "Number of Islands II",
+  "sources": [
+   "https://interviewexperiences.in/company/uber/interview-questions"
+  ],
+  "times_reported": 2
+ },
+ {
+  "company": "Uber",
+  "category": "system_design",
+  "question": "Design Google Calendar.",
+  "sources": [
+   "https://interviewexperiences.in/company/uber/interview-questions"
+  ],
+  "times_reported": 3
+ },
+ {
+  "company": "Uber",
+  "category": "system_design",
+  "question": "Design a parking lot system.",
+  "sources": [
+   "https://interviewexperiences.in/company/uber/interview-questions"
+  ],
+  "times_reported": 2
+ }
+]

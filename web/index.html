@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucent interview practice</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header>
+  <a class="brand" href="/"><canvas class="mark" aria-hidden="true"></canvas><span>Lucent</span></a>
+  <p id="mode" class="pill" role="status">Connecting</p>
+</header>
+
+<main>
+  <section id="setup">
+    <div class="intro">
+      <h1 tabindex="-1">Rehearse the interview before it counts</h1>
+      <p>Questions reported from interviews at 20 large companies, with follow-ups and a score for what you said.</p>
+      <canvas id="logo" role="img" aria-label="Lucent logo: a glass halo with beads orbiting a gem"></canvas>
+    </div>
+
+    <form id="choose" class="slab">
+      <fieldset><legend>Company</legend><div id="companies" class="chips"></div></fieldset>
+      <fieldset><legend>Round</legend><div id="rounds" class="chips"></div></fieldset>
+      <label class="check"><input type="checkbox" id="speak"> Read questions aloud</label>
+      <p class="note">With scoring on, your answers go to Google, which may use free-tier data to improve its products and have people read it. The microphone uses your browser's speech service. Nothing is saved unless you download it.</p>
+      <button class="primary" type="submit">Start interview</button>
+    </form>
+  </section>
+
+  <section id="stage" hidden>
+    <ol id="progress" aria-label="Progress"></ol>
+    <div class="slab">
+      <p id="kind" class="kind"></p>
+      <h2 id="question" tabindex="-1"></h2>
+      <p id="statement"></p>
+      <label for="answer" class="sr">Your answer</label>
+      <textarea id="answer" rows="8" maxlength="6000" placeholder="Type your answer, or use the microphone"></textarea>
+      <p class="hint"><span id="words">0 words</span><span class="keys">Ctrl + Enter to submit</span></p>
+      <p id="notice" role="alert"></p>
+      <div class="row">
+        <button type="button" id="mic" aria-pressed="false">Use microphone</button>
+        <button type="button" id="hear">Hear question</button>
+        <span class="grow"></span>
+        <button type="button" id="quit">End interview</button>
+        <button type="button" id="send" class="primary">Submit answer</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" hidden>
+    <div class="summary slab">
+      <div id="ring" aria-hidden="true"><span id="percent"></span></div>
+      <div><h2 id="total" tabindex="-1"></h2><p id="verdict"></p></div>
+    </div>
+    <div id="report" class="slab" aria-live="polite" hidden></div>
+    <h3 id="answers">Your answers</h3>
+    <ul id="results"></ul>
+    <div class="row">
+      <button type="button" id="save">Download results</button>
+      <button type="button" id="again" class="primary">Practice again</button>
+    </div>
+  </section>
+  <p class="legal">Lucent is a practice tool. It is not affiliated with or endorsed by any company named here; names belong to their owners.</p>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+.env*
+.claude/
+.vercel
+__pycache__/
+result-*.json

@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "outputDirectory": "web",
+  "functions": { "api/*.py": { "includeFiles": "{questions.json,scoring.md}", "maxDuration": 60 } }
+}
