@@ -78,33 +78,60 @@ function clearestVoice() {
 $('mic').hidden = !Recognition;
 $('hear').hidden = !window.speechSynthesis;
 $('hear').onclick = () => say($('question').textContent);
-$('mic').onclick = () => {
-  if (recognition) { // stop() keeps the last words; the button resets when they have arrived
-    recognition.stop();
-    return;
-  }
-  speechSynthesis?.cancel();
-  recognition = new Recognition();
-  recognition.continuous = true;
-  recognition.lang = navigator.language;
-  recognition.onresult = event => {
-    for (let i = event.resultIndex; i < event.results.length; i++)
-      if (event.results[i].isFinal) $('answer').value = ($('answer').value + ' ' + event.results[i][0].transcript).trim();
+// Phones end a session after each phrase (and Android repeats words in continuous mode), and desktop
+// browsers end it after a silence. So each session is restarted until the person presses Stop.
+const onPhone = /Android|iPhone|iPad/i.test(navigator.userAgent);
+const english = [navigator.language, 'en-IN'].find(lang => lang.startsWith('en')); // the interview is in English
+
+const MIC_PROBLEMS = {
+  'not-allowed': 'The microphone is blocked. Allow it for this site in your browser, or type your answer.',
+  'service-not-allowed': 'This browser will not do speech recognition. Use Chrome, Edge or Safari, or type your answer.',
+  'no-speech': 'Nothing was heard. Press Use microphone and speak again.',
+  'audio-capture': 'No microphone was found. Plug one in, or type your answer.',
+  'language-not-supported': 'This browser cannot recognise English speech. Type your answer.',
+  network: 'Speech recognition could not connect. Use Chrome or Edge with internet access, or type your answer.',
+};
+
+function listen(silences) {
+  const session = new Recognition();
+  const before = $('answer').value.trim();
+  let problem = '', heard = false, stopped = false;
+  session.continuous = !onPhone;
+  session.interimResults = true; // words show up while they are being spoken
+  session.lang = english;
+  session.onresult = event => {
+    const results = [...event.results];
+    // a phone's later results repeat the earlier words, so only the last one counts there
+    const said = (onPhone ? results.slice(-1) : results).map(r => r[0].transcript.trim()).join(' ');
+    heard = true;
+    $('answer').value = `${before} ${said}`.trim().slice(0, 6000);
+    $('notice').textContent = '';
     countWords();
   };
-  recognition.onerror = event => {
-    const reasons = {
-      'not-allowed': 'The microphone is blocked. Allow it in your browser, or type your answer.',
-      'no-speech': 'Nothing was heard. Press Use microphone and speak again.',
-      'audio-capture': 'No microphone was found. Plug one in, or type your answer.',
-      network: 'Speech recognition needs an internet connection. Check it, or type your answer.',
-    };
-    $('notice').textContent = reasons[event.error] || `The microphone stopped (${event.error}). You can type instead.`;
+  session.onerror = event => { problem = event.error; };
+  session.onend = () => {
+    const quiet = heard ? 0 : silences + 1;
+    if (!stopped && (!problem || problem === 'no-speech') && quiet < 4) return listen(quiet);
+    if (problem || quiet >= 4) $('notice').textContent = MIC_PROBLEMS[problem || 'no-speech'] || `The microphone stopped (${problem}). You can type instead.`;
+    micOff();
   };
-  recognition.onend = micOff;
-  recognition.start();
+  session.stopListening = () => { stopped = true; session.stop(); }; // stop() still delivers the last words
+  recognition = session;
+  try {
+    session.start();
+  } catch {
+    $('notice').textContent = 'The microphone could not start. Press Use microphone again.';
+    return micOff();
+  }
   $('mic').setAttribute('aria-pressed', 'true');
   $('mic').textContent = 'Stop microphone';
+}
+
+$('mic').onclick = () => {
+  if (recognition) return recognition.stopListening();
+  speechSynthesis?.cancel();
+  $('notice').textContent = '';
+  listen(0);
 };
 
 function countWords() {
@@ -112,7 +139,10 @@ function countWords() {
   $('words').textContent = `${n} ${n === 1 ? 'word' : 'words'}`;
 }
 
-$('answer').oninput = countWords;
+$('answer').oninput = () => {
+  if (recognition) stopVoice(); // typing takes over, so speech cannot overwrite it
+  countWords();
+};
 $('answer').onkeydown = event => {
   if (event.key === 'Enter' && (event.ctrlKey || event.metaKey) && !$('send').disabled) $('send').click();
 };
