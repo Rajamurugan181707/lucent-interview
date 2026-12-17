@@ -107,11 +107,13 @@ def load_questions(company):
     return [q for q in bank if q["company"] == company and "rubric" in q]
 
 
-def pick(questions, n=HOW_MANY):
+def pick(questions, n=HOW_MANY, seen=()):
     """Random questions, always opening with 'Tell me about yourself' when the company has it."""
     opener = [q for q in questions if q["question"] == "Tell me about yourself."]
     rest = [q for q in questions if q not in opener]
-    return (opener + random.sample(rest, len(rest)))[:n]
+    age = {i: order for order, i in enumerate(seen)}  # seen is oldest first
+    rest = sorted(random.sample(rest, len(rest)), key=lambda q: age.get(q.get("id"), -1))
+    return (opener + rest)[:n]
 
 
 def grade(client, question, answer, follow_up=None):

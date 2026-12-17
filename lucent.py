@@ -51,7 +51,9 @@ def start(data):
     if not pool:
         raise ValueError("no questions for that choice")
     chosen = []
-    for q in interview.pick(pool):
+    seen = data.get("seen")
+    seen = [i for i in seen if type(i) is int] if isinstance(seen, list) else []
+    for q in interview.pick(pool, seen=seen):
         item = public(q["id"])
         if item["scored"]:
             item["keyPoints"] = interview.key_points(q)
@@ -244,6 +246,11 @@ def selftest():
         for round_ in ["all", *types]:
             code, body = call("/api/start", {"company": company, "round": round_})
             assert code == 200 and json.loads(body)["questions"], (company, round_)
+    choice = {"company": "Amazon", "round": "coding"}
+    first = [q["id"] for q in json.loads(call("/api/start", choice)[1])["questions"]]
+    again = [q["id"] for q in json.loads(call("/api/start", {**choice, "seen": first})[1])["questions"]]
+    assert not set(first) & set(again), "seen questions must not repeat while unseen ones remain"
+    assert call("/api/start", {**choice, "seen": [[1], "x"]})[0] == 200
     assert json.loads(call("/api/grade", {"id": 0, "answer": "x"})[1]) == {"grade": None}
     assert call("/api/status", headers={"Host": "evil.example"})[0] == 403
     assert call("/api/grade", {"id": 0}, {"Content-Type": "text/plain"})[0] == 403

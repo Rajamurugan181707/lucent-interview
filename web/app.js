@@ -9,6 +9,11 @@ glass($('bg'), 'background', Math.min(devicePixelRatio, 1) * (matchMedia('(point
 glass(document.querySelector('.mark'), 'logo', Math.min(devicePixelRatio, 2));
 glass($('logo'), 'logo', Math.min(devicePixelRatio, 1.5));
 
+// Question ids already asked in this browser, oldest first.
+function seenIds() {
+  try { const list = JSON.parse(localStorage.getItem('seen')); return Array.isArray(list) ? list : []; } catch { return []; }
+}
+
 async function api(path, body) {
   const response = await fetch(path, body && { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   const data = await response.json();
@@ -388,7 +393,10 @@ $('choose').onsubmit = async event => {
   if (document.querySelector('.portal')) return;
   company = picked('company');
   try {
-    questions = (await api('/api/start', { company, round: picked('round') })).questions;
+    const seen = seenIds();
+    questions = (await api('/api/start', { company, round: picked('round'), seen })).questions;
+    const ids = questions.map(q => q.id);
+    try { localStorage.setItem('seen', JSON.stringify([...seen.filter(i => !ids.includes(i)), ...ids])); } catch {}
   } catch (error) {
     $('mode').textContent = `Could not start: ${error.message}`;
     return;
