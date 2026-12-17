@@ -2372,5 +2372,131 @@
    "https://interviewexperiences.in/company/uber/interview-questions"
   ],
   "times_reported": 2
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Given a list of tasks and their prerequisites, return an order in which all tasks can be completed. Explain both a BFS and a DFS approach.",
+  "sources": [
+   "https://www.reddit.com/r/leetcode/comments/1ylm9jb/amazon_sde_ii_l5_interview_loop_experience/"
+  ],
+  "times_reported": 1,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "models it as a topological sort of a directed graph",
+    "Kahn's algorithm with in-degrees, or DFS with post-order",
+    "detects cycles, where no order exists",
+    "O(V+E) time and space"
+   ]
+  }
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Find the length of the longest subarray whose sum equals K.",
+  "sources": [
+   "https://www.reddit.com/r/leetcode/comments/1ylm9jb/amazon_sde_ii_l5_interview_loop_experience/"
+  ],
+  "times_reported": 1,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "prefix sums",
+    "hash map storing the first index of each prefix sum",
+    "handles negative numbers, so a plain sliding window is not enough",
+    "O(n) time and O(n) space"
+   ]
+  }
+ },
+ {
+  "company": "Amazon",
+  "category": "coding",
+  "question": "Parse a stream of text commands and produce the required output. Design it so new commands and states are easy to add.",
+  "sources": [
+   "https://www.reddit.com/r/leetcode/comments/1yaftlm/amazon_sde_ii_interview_predicted_no_hire/"
+  ],
+  "times_reported": 1,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "defines states, inputs and transitions as a finite state machine",
+    "clear class or table design that extends without rewriting",
+    "handles invalid input and unexpected transitions",
+    "walks through an example to test it"
+   ]
+  }
+ },
+ {
+  "company": "Amazon",
+  "category": "system_design",
+  "question": "Design a service that retrieves movies and TV shows: the requirements, classes, attributes and the retrieval function.",
+  "sources": [
+   "https://www.reddit.com/r/leetcode/comments/1ylm9jb/amazon_sde_ii_l5_interview_loop_experience/"
+  ],
+  "times_reported": 1,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "clarifies requirements first",
+    "sensible classes with a shared base for movies and shows",
+    "retrieval with filtering and an index or lookup structure",
+    "clean API, validation and extensibility"
+   ]
+  }
+ },
+ {
+  "company": "Amazon",
+  "category": "system_design",
+  "question": "Design a URL shortener.",
+  "sources": [
+   "https://www.reddit.com/r/leetcode/comments/1ylm9jb/amazon_sde_ii_l5_interview_loop_experience/"
+  ],
+  "times_reported": 1,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "functional and non-functional requirements and APIs",
+    "short code generation such as Base62, avoiding collisions",
+    "database choice and URL mapping, redirect on GET",
+    "caching and scaling for read-heavy traffic"
+   ]
+  }
+ },
+ {
+  "company": "Amazon",
+  "category": "system_design",
+  "question": "Design a file storage and sharing service.",
+  "sources": [
+   "https://www.reddit.com/r/leetcode/comments/1yaftlm/amazon_sde_ii_interview_predicted_no_hire/"
+  ],
+  "times_reported": 1,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "requirements and scale estimate",
+    "separates metadata from file content in object storage",
+    "chunked, resumable upload and download",
+    "replication, permissions and caching"
+   ]
+  }
+ },
+ {
+  "company": "Amazon",
+  "category": "behavioral",
+  "question": "Tell me about a time you integrated generative AI into a project. What did it improve and how did you check its output?",
+  "sources": [
+   "https://www.reddit.com/r/leetcode/comments/1yaftlm/amazon_sde_ii_interview_predicted_no_hire/"
+  ],
+  "times_reported": 1,
+  "rubric": {
+   "scored": true,
+   "key_points": [
+    "concrete project and the candidate's own role",
+    "why AI was the right tool",
+    "how output was verified and failures handled",
+    "measured result or lesson learned"
+   ]
+  }
  }
 ]
