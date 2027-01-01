@@ -1,9 +1,12 @@
 """Lucent: the website for the interviewer. Run: python lucent.py, then open http://127.0.0.1:8765"""
+import hmac
 import json
 import os
 import re
 import sys
 import threading
+import time
+import urllib.parse
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -22,6 +25,32 @@ client = None  # the Gemini key; None means practice mode
 HOSTED = bool(os.environ.get("VERCEL"))  # set by Vercel, where anyone on the internet can reach us
 live = HOSTED  # otherwise True only when run as the website, so tests never use a real key
 problem = ""
+AI_PATHS = ("/api/statement", "/api/grade", "/api/report")  # the calls that spend Gemini quota
+AI_PER_MINUTE, GUESSES_PER_MINUTE = 20, 10
+# shortcut: counted per server instance, so it is not a daily cap; use a shared store if that is needed
+ai_calls, wrong_codes = [], []
+
+
+def full(times, most):
+    """True once `most` events have been recorded in the last minute."""
+    cutoff = time.monotonic() - 60
+    times[:] = [t for t in times if t > cutoff]
+    return len(times) >= most
+
+
+def access(sent):
+    """200 if this visitor may use the AI, else the status to refuse with. No ACCESS_CODE means nobody may."""
+    if not HOSTED:  # your own computer
+        return 200
+    code = os.environ.get("ACCESS_CODE", "").strip()
+    if not code or not sent:
+        return 401
+    if full(wrong_codes, GUESSES_PER_MINUTE):
+        return 429
+    if hmac.compare_digest(urllib.parse.unquote(sent).strip().encode(), code.encode()):
+        return 200
+    wrong_codes.append(time.monotonic())
+    return 401
 
 
 def connect():
@@ -183,7 +212,10 @@ class Handler(BaseHTTPRequestHandler):
             for q in BANK:
                 types = companies.setdefault(q["company"], {})
                 types[q["category"]] = types.get(q["category"], 0) + 1
-            return self.send(200, {"ai": client is not None, "problem": problem, "companies": companies})
+            allowed = access(self.headers.get("X-Access-Code")) == 200
+            locked = client is not None and not allowed
+            return self.send(200, {"ai": client is not None and allowed, "locked": locked,
+                                   "problem": problem, "companies": companies})
         self.send(404, {"error": "not found"})
 
     def do_POST(self):
@@ -193,6 +225,14 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(403, {"error": "forbidden"})
         if self.path not in ROUTES:
             return self.send(404, {"error": "not found"})
+        if self.path in AI_PATHS:
+            code = access(self.headers.get("X-Access-Code"))
+            if code == 200 and full(ai_calls, AI_PER_MINUTE):
+                code = 429
+            if code != 200:
+                return self.send(code, {"error": "Too many requests. Wait a minute." if code == 429
+                                        else "Enter the access code to use AI scoring."})
+            ai_calls.append(time.monotonic())
         global client
         if live and client is None:  # each hosted function starts without a connection
             client = connect()
@@ -258,6 +298,30 @@ def selftest():
     assert call("/../interview.py")[0] == 404
     for path in FILES:
         assert call(path)[0] == 200, path
+    global HOSTED
+    HOSTED, old = True, os.environ.get("ACCESS_CODE")
+    ai_calls.clear()
+    wrong_codes.clear()
+    report_ = {"records": rows}
+    good = {"X-Access-Code": "s%C3%A9same"}
+    os.environ.pop("ACCESS_CODE", None)
+    assert call("/api/report", report_, good)[0] == 401, "no code configured must refuse"
+    os.environ["ACCESS_CODE"] = "s\u00e9same"
+    assert call("/api/report", report_)[0] == 401
+    assert call("/api/report", report_, good)[0] == 200
+    assert call("/api/start", choice)[0] == 200, "practice stays open"
+    ai_calls[:] = [time.monotonic()] * AI_PER_MINUTE
+    assert call("/api/report", report_, good)[0] == 429
+    ai_calls.clear()
+    for _ in range(GUESSES_PER_MINUTE):
+        assert call("/api/report", report_, {"X-Access-Code": "no"})[0] == 401
+    assert call("/api/report", report_, good)[0] == 429, "guessing is slowed down"
+    wrong_codes.clear()
+    HOSTED = False
+    if old is None:
+        os.environ.pop("ACCESS_CODE")
+    else:
+        os.environ["ACCESS_CODE"] = old
     server.shutdown()
     print("Server selftest passed.")
 

@@ -15,7 +15,10 @@ function seenIds() {
 }
 
 async function api(path, body) {
-  const response = await fetch(path, body && { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const headers = { 'X-Access-Code': encodeURIComponent($('code').value.trim()) };
+  const response = await fetch(path, body
+    ? { method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' }, body: JSON.stringify(body) }
+    : { headers });
   const data = await response.json();
   if (!response.ok) throw new Error(data.error);
   return data;
@@ -393,6 +396,11 @@ $('choose').onsubmit = async event => {
   if (document.querySelector('.portal')) return;
   company = picked('company');
   try {
+    await checkStatus();
+    if (status.locked && $('code').value.trim()) {
+      $('mode').textContent = 'Wrong access code. Clear it to practise without scores.';
+      return;
+    }
     const seen = seenIds();
     questions = (await api('/api/start', { company, round: picked('round'), seen })).questions;
     const ids = questions.map(q => q.id);
@@ -406,9 +414,17 @@ $('choose').onsubmit = async event => {
   openStage(company);
 };
 
-try {
+async function checkStatus() {
   status = await api('/api/status');
-  $('mode').textContent = status.ai ? 'AI scoring is on' : status.problem || 'Practice mode: no API key, so no scores';
+  $('codebox').hidden = !(status.locked || $('code').value);
+  $('mode').textContent = status.ai ? 'AI scoring is on' : status.problem
+    || (status.locked ? 'Practice mode: enter the access code for AI scores' : 'Practice mode: no API key, so no scores');
+  try { localStorage.setItem('code', $('code').value); } catch {}
+}
+
+try {
+  try { $('code').value = localStorage.getItem('code') || ''; } catch {}
+  await checkStatus();
   const names = Object.keys(status.companies).sort();
   chips($('companies'), 'company', names.map(n => [n, n]), 'TCS');
   $('companies').onchange = showRounds;
